@@ -1,0 +1,37 @@
+{
+  "mdre": {
+    "combined": {
+      "pearson_r": 0.9434,
+      "spearman_r": 0.7452,
+      "slope": 0.0058,
+      "h_diff_std": 4.7
+    },
+    "asymmetry": {
+      "qwen_residual_std": 1.79,
+      "gemma_residual_std": 1.07,
+      "asymmetry_ratio": 0.6
+    },
+    "per_domain": {
+      "math": {
+        "r": 0.9613,
+        "slope": 0.0073,
+        "pair_acc": 1.0
+      },
+      "coding": {
+        "r": 0.9652,
+        "slope": 0.005,
+        "pair_acc": 1.0
+      },
+      "general": {
+        "r": 0.945,
+        "slope": 0.0057,
+        "pair_acc": 1.0
+      }
+    }
+  },
+  "exp7_nce": {
+    "pearson_r": 0.9625,
+    "slope": 1.3227,
+    "asymmetry_ratio": 2.06
+  }
+}

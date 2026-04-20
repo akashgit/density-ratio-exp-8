@@ -1,0 +1,23 @@
+============================================================
+EXPERIMENT 8: MDRE WITH TEMPERATURE BRIDGES
+============================================================
+
+MDRE (h_0 - h_5 vs true ratio):
+  Pearson r:  0.9434
+  Slope:      0.0058
+  h_diff std: 4.7
+
+Asymmetry (MDRE):
+  Qwen resid_std:  1.8
+  Gemma resid_std: 1.1
+  Ratio: 0.60x
+
+Exp 7 NCE comparison:
+  r=0.9625, slope=1.3227, asymmetry=2.06x
+
+MDRE more symmetric? YES (MDRE=0.60x vs NCE=2.06x)
+
+Per-domain (MDRE):
+  math: r=0.9613 slope=0.0073 pair_acc=1.0000
+  coding: r=0.9652 slope=0.0050 pair_acc=1.0000
+  general: r=0.9450 slope=0.0057 pair_acc=1.0000
